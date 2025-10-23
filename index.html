@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Quiz & Joke App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Interactive Quiz & Joke App 🎯😂</h1>
+    <p>Choose your fun — Apex Planet Internship</p>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <!-- Home Screen -->
+  <main id="home-screen">
+    <h2>Welcome!</h2>
+    <p>Select an option below:</p>
+    <div class="home-buttons">
+      <button id="startQuizBtn">Start Quiz 🧠</button>
+      <button id="randomJokeBtn">Random Joke 🤣</button>
+    </div>
+  </main>
+
+  <!-- Quiz Section -->
+  <section id="quiz-section" class="hidden">
+    <h2>🧠 Web Dev & Python Quiz</h2>
+    <div id="quiz-container">
+      <div id="question"></div>
+      <div id="options"></div>
+      <button id="nextBtn" class="hidden">Next Question</button>
+    </div>
+    <div id="result" class="hidden"></div>
+    <button id="backHomeQuiz" class="backBtn">🏠 Back to Home</button>
+  </section>
+
+  <!-- Joke Section -->
+  <section id="joke-section" class="hidden">
+    <h2>🤣 Random Joke Generator</h2>
+    <p id="jokeText">Click below to get a random joke!</p>
+    <button id="jokeBtn">Get Joke</button>
+    <button id="backHomeJoke" class="backBtn">🏠 Back to Home</button>
+  </section>
+
+
+  <footer>
+    <p>Developed by Tanusri | Apex Planet Internship Task 3</p>
+  </footer>
+
+  <script src="quiz.js"></script>
+  <script src="joke.js"></script>
+</body>
+</html>
